@@ -1,0 +1,22 @@
+.btn-counter{
+    width:10%;
+    height:25px;
+    background-color: rgb(239, 158, 217);
+    border-radius:5px solid black ;
+}
+.btn-str{
+    width:10%;
+    height:25px;
+    background-color: rgb(239, 158, 217);
+    border-radius:5px solid black ;
+}
+.box-dark{
+    width: 30%;
+    height: 30vh;
+    background-color: black;
+}
+.box-white{
+    width: 30%;
+    height: 30vh;
+    background-color:white;
+}
